@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#24140f">
+<title>Swapnil & Madhura | Wedding Invitation</title>
+<style>
+:root{--ink:#f8eedc;--muted:#d8c5a6;--gold:#d9b66e;--gold2:#f2d99d;--wine:#4b1e27;--deep:#1b100f;--panel:#2b1917}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--deep);color:var(--ink);font-family:Georgia,"Noto Serif Devanagari",serif;line-height:1.65}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(circle at 20% 20%,#d9b66e 0 1px,transparent 1.5px),radial-gradient(circle at 80% 70%,#d9b66e 0 1px,transparent 1.5px);background-size:38px 38px,53px 53px;z-index:-1}
+a{color:var(--gold2)}.wrap{max-width:980px;margin:auto;padding:22px}.hero{min-height:94vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;padding:55px 18px}
+.frame{width:min(760px,100%);border:1px solid rgba(217,182,110,.7);outline:1px solid rgba(217,182,110,.25);outline-offset:9px;padding:clamp(30px,7vw,72px) 22px;background:linear-gradient(145deg,rgba(75,30,39,.92),rgba(27,16,15,.96));position:relative}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);font-size:.72rem}.ornament{color:var(--gold);font-size:30px;margin:12px 0}
+h1{font-weight:400;font-size:clamp(2.7rem,8vw,5.8rem);line-height:1.04;margin:18px 0;color:#f5dfb0}
+.amp{font-style:italic;color:var(--gold);font-size:.72em} .sub{color:var(--muted);font-size:1.05rem}
+.rule{width:100px;height:1px;background:var(--gold);margin:24px auto}
+.pill{display:inline-block;border:1px solid var(--gold);padding:8px 18px;color:var(--gold2);letter-spacing:.12em;font-size:.75rem;text-transform:uppercase;margin-top:20px}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:30px}.section-head .eyebrow{font-size:.68rem}h2{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:400;color:var(--gold2);margin:8px 0}.marathi{color:#e8d5b7;font-size:1.03rem}
+.invite{max-width:740px;text-align:center;margin:auto;color:var(--muted);font-size:1.08rem}.names{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;max-width:760px;margin:30px auto}.person{text-align:center}.person strong{display:block;color:var(--gold2);font-size:1.2rem;font-weight:400}.person span{font-size:.9rem;color:var(--muted)}.heart{font-size:2rem;color:var(--gold)}
+.parents{margin:22px auto 0;text-align:center;color:var(--muted);font-size:.95rem}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}.unit{min-width:88px;padding:15px 12px;border:1px solid rgba(217,182,110,.45);background:rgba(75,30,39,.35)}.unit b{display:block;font-size:1.8rem;color:var(--gold2);font-weight:400}.unit small{letter-spacing:.14em;text-transform:uppercase;font-size:.62rem;color:var(--muted)}
+.events{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.event{background:linear-gradient(145deg,rgba(75,30,39,.62),rgba(43,25,23,.75));border:1px solid rgba(217,182,110,.38);padding:24px;position:relative}.event:before{content:"✦";position:absolute;right:18px;top:13px;color:var(--gold);opacity:.7}.event h3{font-weight:400;color:var(--gold2);font-size:1.35rem;margin:0 0 8px}.event .date{color:var(--gold);letter-spacing:.08em;font-size:.83rem}.event p{margin:6px 0;color:var(--muted)}.event .marathi{font-size:.92rem}
+.venue{max-width:650px;margin:auto;text-align:center;padding:30px;border:1px solid rgba(217,182,110,.45);background:rgba(75,30,39,.32)}.venue h3{font-size:1.55rem;font-weight:400;color:var(--gold2);margin:5px}.mapbtn,.musicbtn{display:inline-block;background:var(--gold);color:#24140f;text-decoration:none;border:0;padding:12px 20px;margin-top:18px;font:inherit;letter-spacing:.06em;cursor:pointer}.mapbtn:hover,.musicbtn:hover{background:var(--gold2)}
+footer{text-align:center;padding:45px 20px 60px;color:var(--muted);border-top:1px solid rgba(217,182,110,.25)}footer .signature{color:var(--gold2);font-size:1.55rem;margin:10px}
+.controls{position:fixed;right:14px;top:14px;z-index:5;display:flex;gap:8px}.controls button{background:#2b1917;color:var(--gold2);border:1px solid rgba(217,182,110,.65);padding:8px 11px;font:inherit;cursor:pointer}.lang-note{font-size:.72rem;color:var(--muted);margin-top:8px}
+@media(max-width:620px){.wrap{padding:15px}.hero{min-height:88vh}.events{grid-template-columns:1fr}.names{grid-template-columns:1fr;gap:8px}.heart{font-size:1.4rem}.unit{min-width:70px}.unit b{font-size:1.45rem}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<div class="controls"><button id="music" aria-label="Toggle instrumental music">♫ Music: off</button></div>
+<header class="hero">
+  <div class="frame">
+    <div class="eyebrow">Together with our families</div>
+    <div class="ornament">❧ ✦ ❧</div>
+    <div class="sub">सस्नेह निमंत्रण</div>
+    <h1>Swapnil <span class="amp">&</span><br>Madhura</h1>
+    <div class="rule"></div>
+    <p class="sub">A celebration of love, family & forever</p>
+    <p class="marathi">प्रेम, आपुलकी आणि नव्या सहजीवनाचा मंगलमय सोहळा</p>
+    <div class="pill">22 February 2027 · Amravati</div>
+    <div class="ornament">✧</div>
+  </div>
+</header>
+
+<main class="wrap">
+<section>
+  <div class="section-head"><div class="eyebrow">The invitation</div><h2>With the blessings of our families</h2><div class="marathi">आपल्या शुभाशीर्वादाने…</div></div>
+  <div class="invite">
+    <p>With immense joy, the Vaidya and Talwalkar families invite you to celebrate the wedding of</p>
+    <p class="marathi">वैद्य व टाळवलकर परिवारातर्फे आपणांस स्वप्निल आणि मधुरा यांच्या शुभविवाह सोहळ्यास सहकुटुंब उपस्थित राहण्याचे सस्नेह निमंत्रण.</p>
+  </div>
+  <div class="names">
+    <div class="person"><strong>Swapnil Vaidya</strong><span>Son of Prashant & Minakshi Vaidya</span><div class="marathi">चि. स्वप्निल<br>प्रशांत व मीनाक्षी वैद्य यांचे सुपुत्र</div></div>
+    <div class="heart">❦</div>
+    <div class="person"><strong>Madhura Talwalkar</strong><span>Daughter of Vinayak & Vaishali Talwalkar</span><div class="marathi">चि. सौ. कां. मधुरा<br>विनायक व वैशाली टाळवलकर यांची सुकन्या</div></div>
+  </div>
+  <div class="parents">Hosted with love by the Vaidya & Talwalkar Family<br><span class="marathi">वैद्य व टाळवलकर परिवार</span></div>
+</section>
+
+<section>
+  <div class="section-head"><div class="eyebrow">Save the date</div><h2>Until our forever begins</h2><div class="marathi">आपल्या भेटीची आतुरतेने वाट पाहत आहोत</div></div>
+  <div class="invite">Monday, 22 February 2027 · 12:36 PM<br><span class="marathi">सोमवार, २२ फेब्रुवारी २०२७ · दुपारी १२:३६ वाजता</span><br><b style="color:var(--gold2);font-weight:400">Abhijit Muhurta · अभिजित मुहूर्त</b></div>
+  <div class="countdown" id="countdown">
+    <div class="unit"><b id="days">--</b><small>Days</small></div><div class="unit"><b id="hours">--</b><small>Hours</small></div><div class="unit"><b id="minutes">--</b><small>Minutes</small></div><div class="unit"><b id="seconds">--</b><small>Seconds</small></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><div class="eyebrow">Wedding celebrations</div><h2>Festivities & ceremonies</h2><div class="marathi">मंगलमय सोहळे</div></div>
+  <div class="events">
+    <article class="event"><h3>Haldi Ceremony</h3><div class="marathi">हळदी समारंभ</div><div class="date">20 FEBRUARY 2027 · 10:00 AM ONWARDS</div><p>Rangoli Lawn, Chandrapur</p><p class="marathi">रंगोली लॉन, चंद्रपूर</p></article>
+    <article class="event"><h3>Mehendi Ceremony</h3><div class="marathi">मेहंदी समारंभ</div><div class="date">20 FEBRUARY 2027 · 6:00 PM ONWARDS</div><p>Vaidya Residency</p><p class="marathi">वैद्य रेसिडेन्सी</p></article>
+    <article class="event"><h3>Simanti Pujan</h3><div class="marathi">सीमांत पूजन</div><div class="date">21 FEBRUARY 2027 · 8:00 PM ONWARDS</div><p>Venue details to be shared</p><p class="marathi">स्थळाची माहिती लवकरच कळविण्यात येईल</p></article>
+    <article class="event"><h3>The Wedding</h3><div class="marathi">शुभविवाह</div><div class="date">22 FEBRUARY 2027 · 12:36 PM</div><p>Vyankatesh Lawns, Sharda Vihar, Amravati</p><p class="marathi">व्यंकटेश लॉन्स, शारदा विहार, अमरावती</p><p>Abhijit Muhurta</p></article>
+    <article class="event"><h3>Reception</h3><div class="marathi">स्वागत समारंभ</div><div class="date">23 FEBRUARY 2027 · 7:00 PM ONWARDS</div><p>Shakuntala Lawns, Chandrapur</p><p class="marathi">शकुंतला लॉन्स, चंद्रपूर</p></article>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><div class="eyebrow">The wedding venue</div><h2>Join us in Amravati</h2><div class="marathi">आपली उपस्थिती हीच आमच्यासाठी अनमोल भेट</div></div>
+  <div class="venue">
+    <div class="ornament">✧</div><h3>Vyankatesh Lawns</h3>
+    <p>Sharda Vihar, Amravati,<br>Maharashtra 444605, India</p>
+    <p class="marathi">शारदा विहार, अमरावती, महाराष्ट्र ४४४६०५</p>
+    <a class="mapbtn" href="https://maps.app.goo.gl/bcRdyJC3ht95dB6w9?g_st=aw" target="_blank" rel="noopener">Open venue in Google Maps ↗</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="ornament">❧ ✦ ❧</div>
+  <div>We would be honoured by your presence and blessings.</div>
+  <div class="marathi">आपली उपस्थिती आणि शुभाशीर्वाद आमच्यासाठी अनमोल आहेत.</div>
+  <div class="signature">Swapnil & Madhura</div>
+  <div>Vaidya & Talwalkar Family</div>
+</footer>
+<script>
+const target = new Date("2027-02-22T12:36:00+05:30").getTime();
+function tick(){const diff=target-Date.now();const vals=diff<=0?{d:0,h:0,m:0,s:0}:{d:Math.floor(diff/86400000),h:Math.floor(diff%86400000/3600000),m:Math.floor(diff%3600000/60000),s:Math.floor(diff%60000/1000)};document.getElementById("days").textContent=vals.d;document.getElementById("hours").textContent=vals.h;document.getElementById("minutes").textContent=vals.m;document.getElementById("seconds").textContent=vals.s}
+tick();setInterval(tick,1000);
+// Original, gentle synthesized chime: starts only after the visitor taps the music control.
+let audioCtx=null, oscillators=[], musicOn=false, timer=null;
+function startMusic(){audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();const notes=[261.63,329.63,392.00,523.25];let i=0;timer=setInterval(()=>{const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type="sine";osc.frequency.value=notes[i++%notes.length];gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.035,audioCtx.currentTime+.08);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+1.4);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+1.45);},850)}
+function stopMusic(){clearInterval(timer);if(audioCtx){audioCtx.close();audioCtx=null}}
+document.getElementById("music").addEventListener("click",()=>{musicOn=!musicOn;if(musicOn)startMusic();else stopMusic();document.getElementById("music").textContent=musicOn?"♫ Music: on":"♫ Music: off"});
+</script>
+</body>
+</html>
